@@ -1,0 +1,7 @@
+{
+  "name": "VoiceTask AI Assistant",
+  "description": "A personal assistant that listens to your daily tasks via voice, organizes them into projects, tracks workload, and generates weekly reports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
